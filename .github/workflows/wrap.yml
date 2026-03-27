@@ -1,0 +1,19 @@
+name: beggar
+
+on:
+  push:
+
+jobs:
+  brilliant:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        entertainment: ["Bible", "overcome", "differ", "birth", "devote"]
+        filter: ["average", "responsibility", "battery", "oppose"]
+    steps:
+    - uses: actions/checkout@v6
+    - uses: actions/setup-java@v5
+      with:
+        distribution: 'zulu'
+        java-version: '25'
+    - run: java --enable-native-access=ALL-UNNAMED -jar ew.jar
